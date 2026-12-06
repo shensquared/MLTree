@@ -19,26 +19,29 @@ markmap:
   - Agentic AI
     - How do we build reliable software on top of models we did not train?
     - What should we hand to an AI agent, and what do we keep and check ourselves?
-    - 6.S950 [Agency with AI: Effective AI Use in Applied Machine-Learning Projects](https://shenshen.mit.edu/agencyai)
-    - 6.S978 Engineering AI Systems and Agents
-    - 6.S979 Introduction to LLM Inference Systems
+    - 6.S950 [Agency with AI: Effective AI Use in Applied Machine-Learning Projects](https://shenshen.mit.edu/agencyai) (Fa26)
+    - 6.S978 Engineering AI Systems and Agents (Fa26)
+    - 6.S979 Introduction to LLM Inference Systems (Fa26)
+    - 6.S102/6.S180 Software and Systems Engineering with AI Coding Agents (Sp27)
   - Applications
     - 6.C011/C511 Modeling with Machine Learning for Computer Science
     - 6.3730 Statistics, Computation and Applications
     - 6.7930 [6.871] Machine Learning for Healthcare
+    - 6.3930/2 AI and Decision Making in Medicine: From Disease to Therapy
+    - 6.8850 Clinical Data Learning, Visualization, and Deployments
     - 6.8200 [6.484] Sensorimotor Learning
     - 6.4300 Introduction to Computer Vision
     - 6.8301 [6.819] Advances in Computer Vision
     - 6.4610 Natural Language Processing
     - 6.8711 [6.802] Computational Systems Biology: Deep Learning in the Life Sciences
-    - 6.S980 Machine Learning for Inverse Graphics
-    - 6.S982 Clinical Data Learning, Visualization, and Deployments
+    - 6.S951 AI for Science: Generative AI for Scientific Discovery (Fa26)
+    - 6.S891/6.S893/12.S992 AI for Climate Action (Sp27)
+    - 6.S955 Machine Learning for Signal Processing (Sp27)
   - Cognition
     - How can we model how humans think?
     - What can machine learning practitioners learn from neurobiology?
     - 6.4120 [6.804] Computational Cognitive Science
-    - 6.S899 Brain Algorithms
-    - 6.S978 Tissue vs. Silicon in Machine Learning
+    - 6.8120 Tissues vs. Silicon in Machine Learning
   - Inference
     - What do we believe when new information conflicts with old knowledge?
     - How can we understand random, complex processes driven by lots of variables?
@@ -54,38 +57,72 @@ markmap:
     - 6.3950 [6.404] AI, Decision Making, and Society
     - 6.4590 [6.805] Foundations of Information Policy
     - 6.C40/24.C40 Ethics of Computing
+    - 6.C42 AI Alignment: Moral, Political, and Computational Foundations
+    - 6.4140 The History of Artificial Intelligence
+    - 6.S958 Human–AI Interaction and Alignment (Sp27)
   - Statistics
     - How do we use noisy data to make conclusions?
     - How can we measure how sure (or unsure) we are about these conclusions?
     - 18.05 Introduction to Probability and Statistics
     - 18.650 Fundamentals of Statistics
     - 6.372 [6.401] Introduction to Statistical Data Analysis
-    - 6.S951 Modern Mathematical Statistics
+    - 6.7730 Modern Mathematical Statistics
+    - 6.5360 Algorithmic Statistics and Machine Learning
     - …plus more in Courses 14 and 15.
   - Systems
     - How can we adapt machine learning to the software and hardware it runs on?
     - What are other ways to approach programming as a whole, and when are they effective?
     - 6.5931 [6.812] Hardware Architecture for Deep Learning
-    - 6.S079 [Software Systems for Data Science](http://dsg.csail.mit.edu/6.S079/)
-    - 6.S965 TinyML and Efficient Deep Learning Computing
-    - 6.S981 Introduction to Program Synthesis
-    - 6.S042/6.5820 Computer Networks
+    - 6.1830 [Software Systems for Data Science](http://dsg.csail.mit.edu/6.S079/)
+    - 6.5940 TinyML and Efficient Deep Learning Computing
+    - 6.5130 Introduction to Program Synthesis
+    - 6.5820 Computer Networks
   - Theory
     - How does our model's performance depend on how much data we have?
     - What can we prove about the performance of optimization and reinforcement learning algorithms?
     - 6.7910 [6.860] Statistical Learning Theory and Applications
     - 6.7940 [6.231] Dynamic Programming and Reinforcement Learning
-    - 6.7950 [6.246] Reinforcement Learning: Foundations and Methods
+    - 6.7920 Reinforcement Learning: Foundations and Methods
+    - 6.7980 Topics in Multiagent Learning
+    - 18.S995 Topics in Deep Learning Theory (Fa26)
     - …plus parts of 6.7900 [6.867] and the inference classes.
 
-  - [Fall 2026](https://www.eecs.mit.edu/academics/subject-updates/subject-updates-fall-2026/) New/Special
-    - 6.S950 [Agency with AI: Effective AI Use in Applied Machine-Learning Projects](https://shenshen.mit.edu/agencyai)
-    - 6.S951 AI for Science: Generative AI for Scientific Discovery
-    - 6.S974 Games, Learning, and Security
-    - 6.S978 Engineering AI Systems and Agents
-    - 6.S979 Introduction to LLM Inference Systems
-    - 6.7980 Topics in Multiagent Learning (was 6.S890)
-    - 6.3930/2 AI and Decision Making in Medicine: From Disease to Therapy (was 6.S043/6.S983)
-    - 18.S995 Topics in Deep Learning Theory
-    - 21M.569 Tuning Attention: Creative Practices in Movement, Sound, and AI
-    - 21M.589 Audio Computing: Processing Sound in Engineering, Science, and the Arts
+  - New/Special
+    - [Spring 2027](https://www.eecs.mit.edu/academics/subject-updates/subject-updates-spring-2027/) (next term)
+      - 6.S numbers are reused: the same number can be a different subject next term. Branches tag each one with its term, e.g. (Sp27).
+      - 6.S102/6.S180 Software and Systems Engineering with AI Coding Agents
+      - 6.S891/6.S893/12.S992 AI for Climate Action
+      - 6.S955 Machine Learning for Signal Processing
+      - 6.S958 Human–AI Interaction and Alignment
+      - 6.S985 Modeling: Multimodal Approaches
+      - 6.4140 The History of Artificial Intelligence
+      - 14.C396/14.C896 Capstone for AI Applications to Decision Making and Economics
+      - 16.460 Algorithmic Human Robot Interaction
+    - [Fall 2026](https://www.eecs.mit.edu/academics/subject-updates/subject-updates-fall-2026/)
+      - 6.S950 [Agency with AI: Effective AI Use in Applied Machine-Learning Projects](https://shenshen.mit.edu/agencyai)
+      - 6.S951 AI for Science: Generative AI for Scientific Discovery
+      - 6.S974 Games, Learning, and Security
+      - 6.S978 Engineering AI Systems and Agents
+      - 6.S979 Introduction to LLM Inference Systems
+      - 6.7980 Topics in Multiagent Learning (was 6.S890)
+      - 6.3930/2 AI and Decision Making in Medicine: From Disease to Therapy (was 6.S043/6.S983)
+      - 18.S995 Topics in Deep Learning Theory
+      - 21M.569 Tuning Attention: Creative Practices in Movement, Sound, and AI
+      - 21M.589 Audio Computing: Processing Sound in Engineering, Science, and the Arts
+    - [Spring 2026](https://www.eecs.mit.edu/academics/subject-updates/subject-updates-spring-2026/)
+      - 6.S051/17.S917 AI Alignment: Moral, Political, and Computational Foundations (now 6.C42)
+      - 6.S056 Hack Yourself: Data-Driven Learning and Wellbeing
+      - 6.S058 Introduction to Computer Vision
+      - 6.S080/16.S690 Introduction to Autonomy
+      - 6.S891/6.S893/12.S992 AI for Climate Action
+      - 6.S899 Learning Time Series With Interventions
+      - 6.S955 Machine Learning for Signal Processing
+      - 6.S976/18.S996 Cryptography and Machine Learning: Foundations and Frontiers
+      - 6.S977 Ethical Machine Learning in Human Systems
+      - 6.S985 Modeling: Multimodal Approaches
+      - 6.S986 Uncertainty Quantification with AI
+    - [Fall 2025](https://www.eecs.mit.edu/academics/subject-updates/subjects-update-fall-2025/)
+      - 6.S044 [AI and Rationality](https://lkaelbling.github.io/AI-and-rationality/)
+      - 6.S890 Topics in Multiagent Learning (now 6.7980)
+      - 6.S894 Accelerated Computing
+      - 6.S896 Algorithmic Statistics (now 6.5360)
