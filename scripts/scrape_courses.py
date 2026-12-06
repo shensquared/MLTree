@@ -25,7 +25,8 @@ COURSES_IN_TREE = [
     "18.05",           # Intro Probability and Statistics
     "18.650",          # Fundamentals of Statistics
     "6.372", "6.401",  # Intro Statistical Data Analysis
-    "6.S951",          # Modern Mathematical Statistics
+    "6.7730",          # Modern Mathematical Statistics
+    "6.5360",          # Algorithmic Statistics and ML
     # Inference
     "6.3700", "6.041", # Intro to Probability
     "6.3800", "6.008", # Intro to Inference
@@ -36,38 +37,35 @@ COURSES_IN_TREE = [
     # Theory
     "6.7910", "6.860", # Statistical Learning Theory
     "6.7940", "6.231", # Dynamic Programming and RL
-    "6.7950", "6.246", # RL: Foundations and Methods
+    "6.7920",          # RL: Foundations and Methods
+    "6.7980",          # Topics in Multiagent Learning
     "6.7900",          # Machine Learning (grad)
     # Systems
     "6.5931", "6.812", # Hardware Architecture for DL
-    "6.S079",          # Software Systems for Data Science
-    "6.S965",          # TinyML
-    "6.S981",          # Program Synthesis
-    "6.S042", "6.5820",# Computer Networks
+    "6.1830",          # Software Systems for Data Science
+    "6.5940",          # TinyML
+    "6.5130",          # Program Synthesis
+    "6.5820",          # Computer Networks
     # Society
     "6.3950", "6.404", # AI, Decision Making, and Society
     "6.4590", "6.805", # Foundations of Information Policy
     "6.C40", "24.C40", # Ethics of Computing
+    "6.C42",           # AI Alignment
+    "6.4140",          # History of AI
     # Cognition
     "6.4120", "6.804", # Computational Cognitive Science
-    "6.S899",          # Brain Algorithms
-    "6.S978",          # Tissue vs Silicon in ML
+    "6.8120",          # Tissues vs Silicon in ML
     # Applications
     "6.C011", "6.C511",# Modeling with ML for CS
     "6.3730",          # Statistics, Computation and Applications
     "6.7930", "6.871", # ML for Healthcare
+    "6.3930", "6.3932",# AI and Decision Making in Medicine
+    "6.8850",          # Clinical Data Learning
     "6.8200", "6.484", # Sensorimotor Learning
     "6.4300",          # Intro to Computer Vision
     "6.8301", "6.819", # Advances in Computer Vision
     "6.4610",          # NLP
     "6.8711", "6.802", # Computational Systems Biology
-    "6.S980",          # ML for Inverse Graphics
-    "6.S982",          # Clinical Data Learning
-    # Fall 2025 Special
-    "6.S044",          # AI and Rationality
-    "6.S890",          # Topics in Multiagent Learning
-    "6.S894",          # Accelerated Computing
-    "6.S896",          # Algorithmic Statistics
 ]
 
 
