@@ -20,9 +20,9 @@ markmap:
     - How do we build reliable software on top of models we did not train?
     - What should we hand to an AI agent, and what do we keep and check ourselves?
     - 6.S950 [Agency with AI: Effective AI Use in Applied Machine-Learning Projects](https://shenshen.mit.edu/agencyai) (Fa26)
-    - 6.S978 Engineering AI Systems and Agents (Fa26)
+    - 6.S978 [Engineering AI Systems and Agents](https://ai-eng.oasys-lab.org) (Fa26)
     - 6.S979 Introduction to LLM Inference Systems (Fa26)
-    - 6.S102/6.S180 Software and Systems Engineering with AI Coding Agents (Sp27)
+    - 6.S102/6.S180 [Software and Systems Engineering with AI Coding Agents](https://github.mit.edu/pages/6S102-6S180/sp27/syllabus.html) (Sp27)
   - Applications
     - 6.C011/C511 Modeling with Machine Learning for Computer Science
     - 6.3730 Statistics, Computation and Applications
@@ -90,7 +90,7 @@ markmap:
   - New/Special
     - [Spring 2027](https://www.eecs.mit.edu/academics/subject-updates/subject-updates-spring-2027/) (next term)
       - 6.S numbers are reused: the same number can be a different subject next term. Branches tag each one with its term, e.g. (Sp27).
-      - 6.S102/6.S180 Software and Systems Engineering with AI Coding Agents
+      - 6.S102/6.S180 [Software and Systems Engineering with AI Coding Agents](https://github.mit.edu/pages/6S102-6S180/sp27/syllabus.html)
       - 6.S891/6.S893/12.S992 AI for Climate Action
       - 6.S955 Machine Learning for Signal Processing
       - 6.S958 Human–AI Interaction and Alignment
@@ -102,7 +102,7 @@ markmap:
       - 6.S950 [Agency with AI: Effective AI Use in Applied Machine-Learning Projects](https://shenshen.mit.edu/agencyai)
       - 6.S951 AI for Science: Generative AI for Scientific Discovery
       - 6.S974 Games, Learning, and Security
-      - 6.S978 Engineering AI Systems and Agents
+      - 6.S978 [Engineering AI Systems and Agents](https://ai-eng.oasys-lab.org)
       - 6.S979 Introduction to LLM Inference Systems
       - 6.7980 Topics in Multiagent Learning (was 6.S890)
       - 6.3930/2 AI and Decision Making in Medicine: From Disease to Therapy (was 6.S043/6.S983)
