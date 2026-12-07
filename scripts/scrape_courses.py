@@ -46,6 +46,12 @@ COURSES_IN_TREE = [
     "6.5940",          # TinyML
     "6.5130",          # Program Synthesis
     "6.5820",          # Computer Networks
+    # Optimization
+    "6.C06",           # Linear Algebra and Optimization
+    "6.C57", "6.C571", # Optimization Methods
+    "6.7220", "6.252", # Nonlinear Optimization
+    "6.7230", "6.256", # Semidefinite Optimization
+    "6.7250", "6.485", # Optimization for ML
     # Society
     "6.3950", "6.404", # AI, Decision Making, and Society
     "6.4590", "6.805", # Foundations of Information Policy

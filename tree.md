@@ -43,6 +43,14 @@ markmap:
     - What can machine learning practitioners learn from neurobiology?
     - 6.4120 [6.804] Computational Cognitive Science
     - 6.8120 Tissues vs. Silicon in Machine Learning
+  - Optimization
+    - How do we find the model parameters that best fit the data?
+    - When is an optimization problem easy to solve, and how fast can we solve it?
+    - 6.C06 Linear Algebra and Optimization
+    - 6.C57/6.C571 Optimization Methods
+    - 6.7220 [6.252] Nonlinear Optimization
+    - 6.7230 [6.256] Algebraic Techniques and Semidefinite Optimization
+    - 6.7250 [6.485] Optimization for Machine Learning
   - Society
     - Who is harmed from how machine learning is used? Who benefits?
     - Who gets to decide how machine learning is used? And how should it be used?
