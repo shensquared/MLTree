@@ -39,6 +39,9 @@ COURSES_IN_TREE = [
     "6.7940", "6.231", # Dynamic Programming and RL
     "6.7920",          # RL: Foundations and Methods
     "6.7980",          # Topics in Multiagent Learning
+    "6.7480",          # Information Theory: From Coding to Learning
+    "6.7970",          # Symmetry and its Applications to ML
+    "9.522",           # Statistical Reinforcement Learning
     "6.7900",          # Machine Learning (grad)
     # Systems
     "6.5931", "6.812", # Hardware Architecture for DL

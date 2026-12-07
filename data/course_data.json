@@ -571,6 +571,19 @@
     "title": "Optimization for Machine Learning",
     "units": 12
   },
+  "6.7480": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7480",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7480",
+    "description": "Introduces fundamentals of information theory and its applications to contemporary problems in statistics, machine learning, and computer science. A thorough study of information measures, including Fisher information, f-divergences, their convex duality, and variational characterizations. Covers...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Information Theory: From Coding to Learning",
+    "units": 12
+  },
   "6.7700": {
     "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7700",
     "course_url": "http://student.mit.edu/catalog/m6c.html#6.7700",
@@ -738,6 +751,19 @@
     "offered_spring": false,
     "offered_summer": false,
     "title": "Deep Learning",
+    "units": 12
+  },
+  "6.7970": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7970",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7970",
+    "description": "Introduces group representation theory to design symmetry-preserving machine learning algorithms, emphasizing the connections between mathematics, physics, and data-driven models. Students implement core mathematical concepts in code to construct algorithms that operate on structured data \u2014 such ...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Symmetry and its Applications to Machine Learning",
     "units": 12
   },
   "6.7980": {
@@ -1063,6 +1089,32 @@
     "offered_spring": false,
     "offered_summer": false,
     "title": "Optimization Methods",
+    "units": 12
+  },
+  "9.522": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=9.522",
+    "course_url": "http://student.mit.edu/catalog/m9b.html#9.522",
+    "description": "Focuses on sample complexity and algorithms for online learning and decision-making. Prediction of individual sequences, online regression, and online density estimation. Multi-armed and contextual bandits. Decision-making with structured observations and the decision-estimation coefficient. Freq...",
+    "instructors": "A. Rakhlin",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Statistical Reinforcement Learning",
+    "units": 12
+  },
+  "9.651": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=9.522",
+    "course_url": "http://student.mit.edu/catalog/m9b.html#9.522",
+    "description": "Focuses on sample complexity and algorithms for online learning and decision-making. Prediction of individual sequences, online regression, and online density estimation. Multi-armed and contextual bandits. Decision-making with structured observations and the decision-estimation coefficient. Freq...",
+    "instructors": "A. Rakhlin",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Statistical Reinforcement Learning",
     "units": 12
   }
 }
