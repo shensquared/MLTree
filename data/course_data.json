@@ -298,6 +298,32 @@
     "title": "Statistics, Computation and Applications",
     "units": 12
   },
+  "6.4210": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.4210",
+    "course_url": "http://student.mit.edu/catalog/m6d.html#6.4210",
+    "description": "Introduces the fundamental algorithmic approaches for creating robot systems that can autonomously manipulate physical objects in unstructured environments such as homes and restaurants. Topics include perception (including approaches based on deep learning and approaches based on 3D geometry), p...",
+    "instructors": "L. Kaelbling",
+    "level": "U",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Robotic Manipulation",
+    "units": 15
+  },
+  "6.4212": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.4212",
+    "course_url": "http://student.mit.edu/catalog/m6d.html#6.4212",
+    "description": "Introduces the fundamental algorithmic approaches for creating robot systems that can autonomously manipulate physical objects in unstructured environments such as homes and restaurants. Topics include perception (including approaches based on deep learning and approaches based on 3D geometry), p...",
+    "instructors": "L. P. Kaelbling",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Robotic Manipulation",
+    "units": 12
+  },
   "6.4300": {
     "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.4300",
     "course_url": "http://student.mit.edu/catalog/m6d.html#6.4300",
@@ -649,6 +675,19 @@
     "title": "Topics in Multiagent Learning",
     "units": 12
   },
+  "6.800": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.4210",
+    "course_url": "http://student.mit.edu/catalog/m6d.html#6.4210",
+    "description": "Introduces the fundamental algorithmic approaches for creating robot systems that can autonomously manipulate physical objects in unstructured environments such as homes and restaurants. Topics include perception (including approaches based on deep learning and approaches based on 3D geometry), p...",
+    "instructors": "L. Kaelbling",
+    "level": "U",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Robotic Manipulation",
+    "units": 15
+  },
   "6.802": {
     "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.8711",
     "course_url": "http://student.mit.edu/catalog/m6d.html#6.8711",
@@ -765,6 +804,19 @@
     "offered_summer": false,
     "title": "Advances in Computer Vision",
     "units": 15
+  },
+  "6.843": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.4212",
+    "course_url": "http://student.mit.edu/catalog/m6d.html#6.4212",
+    "description": "Introduces the fundamental algorithmic approaches for creating robot systems that can autonomously manipulate physical objects in unstructured environments such as homes and restaurants. Topics include perception (including approaches based on deep learning and approaches based on 3D geometry), p...",
+    "instructors": "L. P. Kaelbling",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Robotic Manipulation",
+    "units": 12
   },
   "6.860": {
     "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7910",

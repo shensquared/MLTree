@@ -62,6 +62,7 @@ COURSES_IN_TREE = [
     "6.3930", "6.3932",# AI and Decision Making in Medicine
     "6.8850",          # Clinical Data Learning
     "6.8200", "6.484", # Sensorimotor Learning
+    "6.4210", "6.4212",# Robotic Manipulation
     "6.4300",          # Intro to Computer Vision
     "6.8301", "6.819", # Advances in Computer Vision
     "6.4610",          # NLP
