@@ -30,6 +30,7 @@ markmap:
     - 6.3930/2 AI and Decision Making in Medicine: From Disease to Therapy
     - 6.8850 Clinical Data Learning, Visualization, and Deployments
     - 6.8200 [6.484] Sensorimotor Learning
+    - 6.4210/6.4212 Robotic Manipulation
     - 6.4300 Introduction to Computer Vision
     - 6.8301 [6.819] Advances in Computer Vision
     - 6.4610 Natural Language Processing
@@ -42,15 +43,6 @@ markmap:
     - What can machine learning practitioners learn from neurobiology?
     - 6.4120 [6.804] Computational Cognitive Science
     - 6.8120 Tissues vs. Silicon in Machine Learning
-  - Inference
-    - What do we believe when new information conflicts with old knowledge?
-    - How can we understand random, complex processes driven by lots of variables?
-    - 6.3700 [6.041] Introduction to Probability
-    - 6.3800 [6.008] Introduction to Inference
-    - 6.7700 [6.436] Fundamentals of Probability
-    - 6.7800 [6.437] Inference and Information
-    - 6.7810 [6.438] Algorithms for Inference
-    - 6.7830 [6.435] Bayesian Modeling and Inference
   - Society
     - Who is harmed from how machine learning is used? Who benefits?
     - Who gets to decide how machine learning is used? And how should it be used?
@@ -60,14 +52,22 @@ markmap:
     - 6.C42 AI Alignment: Moral, Political, and Computational Foundations
     - 6.4140 The History of Artificial Intelligence
     - 6.S958 Human–AI Interaction and Alignment (Sp27)
-  - Statistics
+  - Statistics and Inference
     - How do we use noisy data to make conclusions?
     - How can we measure how sure (or unsure) we are about these conclusions?
+    - What do we believe when new information conflicts with old knowledge?
+    - How can we understand random, complex processes driven by lots of variables?
     - 18.05 Introduction to Probability and Statistics
-    - 18.650 Fundamentals of Statistics
+    - 6.3700 [6.041] Introduction to Probability
     - 6.372 [6.401] Introduction to Statistical Data Analysis
-    - 6.7730 Modern Mathematical Statistics
+    - 6.3800 [6.008] Introduction to Inference
+    - 18.650 Fundamentals of Statistics
     - 6.5360 Algorithmic Statistics and Machine Learning
+    - 6.7700 [6.436] Fundamentals of Probability
+    - 6.7730 Modern Mathematical Statistics
+    - 6.7800 [6.437] Inference and Information
+    - 6.7810 [6.438] Algorithms for Inference
+    - 6.7830 [6.435] Bayesian Modeling and Inference
     - …plus more in Courses 14 and 15.
   - Systems
     - How can we adapt machine learning to the software and hardware it runs on?
