@@ -103,6 +103,32 @@
     "title": "Dynamic Programming and Reinforcement Learning",
     "units": 12
   },
+  "6.252": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7220",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7220",
+    "description": "Unified analytical and computational approach to nonlinear optimization problems. Unconstrained optimization methods include gradient, conjugate direction, Newton, sub-gradient and first-order methods. Constrained optimization methods include feasible directions, projection, interior point method...",
+    "instructors": "X. Sun",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Nonlinear Optimization",
+    "units": 12
+  },
+  "6.256": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7230",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7230",
+    "description": "Theory and computational techniques for optimization problems involving polynomial equations and inequalities with particular, emphasis on the connections with semidefinite optimization. Develops algebraic and numerical approaches of general applicability, with a view towards methods that simulta...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Algebraic Techniques and Semidefinite Optimization",
+    "units": 12
+  },
   "6.3700": {
     "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.3700",
     "course_url": "http://student.mit.edu/catalog/m6c.html#6.3700",
@@ -428,6 +454,19 @@
     "title": "Sensorimotor Learning",
     "units": 12
   },
+  "6.485": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7250",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7250",
+    "description": "Optimization algorithms are central to all of machine learning. Covers a variety of topics in optimization, with a focus on non-convex optimization. Focuses on both classical and cutting-edge results, including foundational topics grounded in convexity, complexity theory of first-order methods, s...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Optimization for Machine Learning",
+    "units": 12
+  },
   "6.5130": {
     "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.5130",
     "course_url": "http://student.mit.edu/catalog/m6a.html#6.5130",
@@ -491,6 +530,58 @@
     "offered_spring": false,
     "offered_summer": false,
     "title": "TinyML and Efficient Deep Learning Computing",
+    "units": 12
+  },
+  "6.7220": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7220",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7220",
+    "description": "Unified analytical and computational approach to nonlinear optimization problems. Unconstrained optimization methods include gradient, conjugate direction, Newton, sub-gradient and first-order methods. Constrained optimization methods include feasible directions, projection, interior point method...",
+    "instructors": "X. Sun",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Nonlinear Optimization",
+    "units": 12
+  },
+  "6.7230": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7230",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7230",
+    "description": "Theory and computational techniques for optimization problems involving polynomial equations and inequalities with particular, emphasis on the connections with semidefinite optimization. Develops algebraic and numerical approaches of general applicability, with a view towards methods that simulta...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Algebraic Techniques and Semidefinite Optimization",
+    "units": 12
+  },
+  "6.7250": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7250",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7250",
+    "description": "Optimization algorithms are central to all of machine learning. Covers a variety of topics in optimization, with a focus on non-convex optimization. Focuses on both classical and cutting-edge results, including foundational topics grounded in convexity, complexity theory of first-order methods, s...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Optimization for Machine Learning",
+    "units": 12
+  },
+  "6.7480": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7480",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7480",
+    "description": "Introduces fundamentals of information theory and its applications to contemporary problems in statistics, machine learning, and computer science. A thorough study of information measures, including Fisher information, f-divergences, their convex duality, and variational characterizations. Covers...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Information Theory: From Coding to Learning",
     "units": 12
   },
   "6.7700": {
@@ -660,6 +751,19 @@
     "offered_spring": false,
     "offered_summer": false,
     "title": "Deep Learning",
+    "units": 12
+  },
+  "6.7970": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.7970",
+    "course_url": "http://student.mit.edu/catalog/m6c.html#6.7970",
+    "description": "Introduces group representation theory to design symmetry-preserving machine learning algorithms, emphasizing the connections between mathematics, physics, and data-driven models. Students implement core mathematical concepts in code to construct algorithms that operate on structured data \u2014 such ...",
+    "instructors": "",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": false,
+    "offered_spring": true,
+    "offered_summer": false,
+    "title": "Symmetry and its Applications to Machine Learning",
     "units": 12
   },
   "6.7980": {
@@ -909,6 +1013,19 @@
     "title": "Modeling with Machine Learning for Computer Science",
     "units": 6
   },
+  "6.C06": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.C06",
+    "course_url": "http://student.mit.edu/catalog/m6e.html#6.C06",
+    "description": "Introductory course in linear algebra and optimization, assuming no prior exposure to linear algebra and starting from the basics, including vectors, matrices, eigenvalues, singular values, and least squares. Covers the basics in optimization including convex optimization, linear/quadratic progra...",
+    "instructors": "P. Parrilo",
+    "level": "U",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Linear Algebra and Optimization",
+    "units": 12
+  },
   "6.C40": {
     "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.C40",
     "course_url": "http://student.mit.edu/catalog/m6e.html#6.C40",
@@ -947,5 +1064,57 @@
     "offered_summer": false,
     "title": "Modeling with Machine Learning for Computer Science",
     "units": 6
+  },
+  "6.C57": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.C57",
+    "course_url": "http://student.mit.edu/catalog/m6e.html#6.C57",
+    "description": "Introduction to the methods and applications of optimization. Topics include linear optimization, duality, non-linear optimization, integer optimization, and optimization under uncertainty. Instruction provided in modeling techniques to address problems arising in practice, mathematical theory to...",
+    "instructors": "S. Gupta, S. Amin",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Optimization Methods",
+    "units": 12
+  },
+  "6.C571": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=6.C571",
+    "course_url": "http://student.mit.edu/catalog/m6e.html#6.C571",
+    "description": "Introduction to the methods and applications of optimization. Topics include linear optimization, duality, non-linear optimization, integer optimization, and optimization under uncertainty. Instruction provided in modeling techniques to address problems arising in practice, mathematical theory to...",
+    "instructors": "S. Gupta, S. Amin",
+    "level": "U",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Optimization Methods",
+    "units": 12
+  },
+  "9.522": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=9.522",
+    "course_url": "http://student.mit.edu/catalog/m9b.html#9.522",
+    "description": "Focuses on sample complexity and algorithms for online learning and decision-making. Prediction of individual sequences, online regression, and online density estimation. Multi-armed and contextual bandits. Decision-making with structured observations and the decision-estimation coefficient. Freq...",
+    "instructors": "A. Rakhlin",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Statistical Reinforcement Learning",
+    "units": 12
+  },
+  "9.651": {
+    "catalog_url": "http://student.mit.edu/catalog/search.cgi?search=9.522",
+    "course_url": "http://student.mit.edu/catalog/m9b.html#9.522",
+    "description": "Focuses on sample complexity and algorithms for online learning and decision-making. Prediction of individual sequences, online regression, and online density estimation. Multi-armed and contextual bandits. Decision-making with structured observations and the decision-estimation coefficient. Freq...",
+    "instructors": "A. Rakhlin",
+    "level": "G",
+    "offered_IAP": false,
+    "offered_fall": true,
+    "offered_spring": false,
+    "offered_summer": false,
+    "title": "Statistical Reinforcement Learning",
+    "units": 12
   }
 }

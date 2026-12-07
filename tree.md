@@ -43,6 +43,29 @@ markmap:
     - What can machine learning practitioners learn from neurobiology?
     - 6.4120 [6.804] Computational Cognitive Science
     - 6.8120 Tissues vs. Silicon in Machine Learning
+  - Learning Theory
+    - How does our model's performance depend on how much data we have?
+    - Why do huge neural networks generalize even when they could memorize the training data?
+    - 6.7910 [6.860] Statistical Learning Theory and Applications
+    - 6.7480 Information Theory: From Coding to Learning
+    - 6.7970 Symmetry and its Applications to Machine Learning
+    - 18.S995 Topics in Deep Learning Theory (Fa26)
+    - …plus parts of 6.7900 [6.867] and the inference classes.
+  - Optimization
+    - How do we find the model parameters that best fit the data?
+    - When is an optimization problem easy to solve, and how fast can we solve it?
+    - 6.C06 Linear Algebra and Optimization
+    - 6.C57/6.C571 Optimization Methods
+    - 6.7220 [6.252] Nonlinear Optimization
+    - 6.7230 [6.256] Algebraic Techniques and Semidefinite Optimization
+    - 6.7250 [6.485] Optimization for Machine Learning
+  - Reinforcement Learning
+    - How can an agent learn to act well from trial and error?
+    - How do we make good decisions when today's actions shape tomorrow's options?
+    - 6.7920 Reinforcement Learning: Foundations and Methods
+    - 6.7940 [6.231] Dynamic Programming and Reinforcement Learning
+    - 6.7980 Topics in Multiagent Learning
+    - 9.522 Statistical Reinforcement Learning
   - Society
     - Who is harmed from how machine learning is used? Who benefits?
     - Who gets to decide how machine learning is used? And how should it be used?
@@ -77,15 +100,6 @@ markmap:
     - 6.5940 TinyML and Efficient Deep Learning Computing
     - 6.5130 Introduction to Program Synthesis
     - 6.5820 Computer Networks
-  - Theory
-    - How does our model's performance depend on how much data we have?
-    - What can we prove about the performance of optimization and reinforcement learning algorithms?
-    - 6.7910 [6.860] Statistical Learning Theory and Applications
-    - 6.7940 [6.231] Dynamic Programming and Reinforcement Learning
-    - 6.7920 Reinforcement Learning: Foundations and Methods
-    - 6.7980 Topics in Multiagent Learning
-    - 18.S995 Topics in Deep Learning Theory (Fa26)
-    - …plus parts of 6.7900 [6.867] and the inference classes.
 
   - New/Special
     - [Spring 2027](https://www.eecs.mit.edu/academics/subject-updates/subject-updates-spring-2027/) (next term)
