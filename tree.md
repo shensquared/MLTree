@@ -29,8 +29,8 @@ markmap:
     - 6.7930 [6.871] Machine Learning for Healthcare
     - 6.3930/2 AI and Decision Making in Medicine: From Disease to Therapy
     - 6.8850 Clinical Data Learning, Visualization, and Deployments
-    - 6.8200 [6.484] Sensorimotor Learning
     - 6.4210/6.4212 Robotic Manipulation
+    - 6.8130 Embodied Intelligence
     - 6.4300 Introduction to Computer Vision
     - 6.8301 [6.819] Advances in Computer Vision
     - 6.4610 Natural Language Processing
@@ -65,6 +65,7 @@ markmap:
     - 6.7920 Reinforcement Learning: Foundations and Methods
     - 6.7940 [6.231] Dynamic Programming and Reinforcement Learning
     - 6.7980 Topics in Multiagent Learning
+    - 6.8200 [6.484] Sensorimotor Learning
     - 9.522 Statistical Reinforcement Learning
   - Society
     - Who is harmed from how machine learning is used? Who benefits?

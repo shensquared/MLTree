@@ -72,6 +72,7 @@ COURSES_IN_TREE = [
     "6.8850",          # Clinical Data Learning
     "6.8200", "6.484", # Sensorimotor Learning
     "6.4210", "6.4212",# Robotic Manipulation
+    "6.8130",          # Embodied Intelligence
     "6.4300",          # Intro to Computer Vision
     "6.8301", "6.819", # Advances in Computer Vision
     "6.4610",          # NLP
@@ -103,6 +104,32 @@ def normalize_course_number(num: str) -> str:
     num = num.strip()
     # Standardize format
     return num
+
+
+# Catalog pages already fetched, by URL.
+CATALOG_PAGES = {}
+
+
+def not_offered_regularly(catalog_url: str, subject_id: str) -> bool:
+    """
+    Fireroad has no field for this, so read the MIT catalog entry, which says
+    "Not offered regularly; consult department" for such subjects.
+    """
+    if not catalog_url:
+        return False
+
+    page_url = catalog_url.split("#")[0]
+    if page_url not in CATALOG_PAGES:
+        req = urllib.request.Request(page_url, headers={"User-Agent": "MLCoursesTree/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as response:
+            CATALOG_PAGES[page_url] = response.read().decode("latin-1")
+
+    page = CATALOG_PAGES[page_url]
+    start = page.find(f'name="{subject_id}"')
+    if start < 0:
+        return False
+    end = page.find("<a name=", start + 1)
+    return "Not offered regularly" in page[start:end if end > 0 else None]
 
 
 def extract_relevant_courses(all_courses: list) -> dict:
@@ -167,6 +194,7 @@ def extract_relevant_courses(all_courses: list) -> dict:
                 "offered_spring": course.get("offered_spring", False),
                 "offered_IAP": course.get("offered_IAP", False),
                 "offered_summer": course.get("offered_summer", False),
+                "not_offered_regularly": not_offered_regularly(course_url, subject_id),
                 "title": course.get("title", ""),
                 "description": description,
                 "catalog_url": catalog_url,
