@@ -366,8 +366,8 @@ def get_filter_script(course_data: dict) -> str:
 
       // Check semester filter
       let semesterOk = true;
-      if (filters.semester === 'fall') semesterOk = data.offered_fall;
-      if (filters.semester === 'spring') semesterOk = data.offered_spring;
+      if (filters.semester === 'fall') semesterOk = data.offered_fall && !data.not_offered_regularly;
+      if (filters.semester === 'spring') semesterOk = data.offered_spring && !data.not_offered_regularly;
 
       // Check level filter
       let levelOk = true;
@@ -469,7 +469,8 @@ def get_filter_script(course_data: dict) -> str:
     if (data.offered_fall) semesters.push('Fall');
     if (data.offered_spring) semesters.push('Spring');
     if (data.offered_IAP) semesters.push('IAP');
-    const semesterStr = semesters.length > 0 ? semesters.join(', ') : 'Not offered';
+    let semesterStr = semesters.length > 0 ? semesters.join(', ') : 'Not offered';
+    if (data.not_offered_regularly) semesterStr = 'Not offered regularly; consult department';
 
     const levelStr = data.level === 'G' ? 'Graduate' : 'Undergraduate';
     const unitsStr = data.units ? data.units + ' units' : '';
