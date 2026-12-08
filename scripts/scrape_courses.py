@@ -110,13 +110,14 @@ def normalize_course_number(num: str) -> str:
 CATALOG_PAGES = {}
 
 
-def not_offered_regularly(catalog_url: str, subject_id: str) -> bool:
+def catalog_not_offered(catalog_url: str, subject_id: str) -> str:
     """
-    Fireroad has no field for this, so read the MIT catalog entry, which says
-    "Not offered regularly; consult department" for such subjects.
+    Fireroad has no field for this, so read the MIT catalog entry. It says
+    "Not offered regularly; consult department" in the text, or carries a
+    "Not offered academic year 2026-2027" icon. Returns that wording, or "".
     """
     if not catalog_url:
-        return False
+        return ""
 
     page_url = catalog_url.split("#")[0]
     if page_url not in CATALOG_PAGES:
@@ -127,9 +128,16 @@ def not_offered_regularly(catalog_url: str, subject_id: str) -> bool:
     page = CATALOG_PAGES[page_url]
     start = page.find(f'name="{subject_id}"')
     if start < 0:
-        return False
+        return ""
     end = page.find("<a name=", start + 1)
-    return "Not offered regularly" in page[start:end if end > 0 else None]
+    entry = page[start:end if end > 0 else None]
+
+    match = re.search(r'alt="(Not offered academic year [^"]+)"', entry)
+    if match:
+        return match.group(1)
+    if "Not offered regularly" in entry:
+        return "Not offered regularly; consult department"
+    return ""
 
 
 def extract_relevant_courses(all_courses: list) -> dict:
@@ -194,7 +202,7 @@ def extract_relevant_courses(all_courses: list) -> dict:
                 "offered_spring": course.get("offered_spring", False),
                 "offered_IAP": course.get("offered_IAP", False),
                 "offered_summer": course.get("offered_summer", False),
-                "not_offered_regularly": not_offered_regularly(course_url, subject_id),
+                "not_offered": catalog_not_offered(course_url, subject_id),
                 "title": course.get("title", ""),
                 "description": description,
                 "catalog_url": catalog_url,
